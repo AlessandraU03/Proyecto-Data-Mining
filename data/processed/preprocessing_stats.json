@@ -1,0 +1,26 @@
+{
+  "n_rows_original": 330087,
+  "n_columns_final": 17,
+  "missing_before": {
+    "last-week": 9.79
+  },
+  "missing_after": {},
+  "year_range": [
+    1958,
+    2021
+  ],
+  "top10_balance": {
+    "0": 0.788,
+    "1": 0.212
+  },
+  "weeks_on_chart_stats": {
+    "count": 330087.0,
+    "mean": 9.16,
+    "std": 7.62,
+    "min": 1.0,
+    "25%": 4.0,
+    "50%": 7.0,
+    "75%": 13.0,
+    "max": 90.0
+  }
+}

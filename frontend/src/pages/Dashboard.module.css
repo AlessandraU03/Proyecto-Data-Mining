@@ -1,0 +1,85 @@
+.page { display: flex; flex-direction: column; gap: 2rem; }
+
+.loading {
+  display: flex; flex-direction: column; align-items: center;
+  justify-content: center; gap: 1.5rem; height: 60vh;
+}
+.loadingText {
+  font-family: var(--font-display); font-size: 1.8rem;
+  color: var(--gold); letter-spacing: 6px;
+}
+.loadingBar {
+  width: 300px; height: 2px; background: #222; overflow: hidden;
+}
+.loadingFill {
+  height: 100%; width: 40%; background: var(--gold);
+  animation: loading 1.2s ease-in-out infinite alternate;
+}
+@keyframes loading { from { transform: translateX(-100%); } to { transform: translateX(350%); } }
+
+.error {
+  display: flex; flex-direction: column; align-items: center;
+  gap: 1rem; padding: 4rem; text-align: center;
+}
+.errorIcon { font-size: 2rem; color: var(--red); }
+.errorHint { font-family: var(--font-mono); font-size: 0.75rem; color: var(--gray-light); }
+
+/* ── KPI Row ──────────────────────────────── */
+.kpiRow {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px;
+  border: 1px solid #1e1e1e; background: #1e1e1e;
+}
+.statCard {
+  background: var(--black); padding: 1.5rem;
+  display: flex; flex-direction: column; gap: 0.4rem;
+}
+.statLabel {
+  font-family: var(--font-mono); font-size: 0.6rem;
+  color: var(--gray-light); letter-spacing: 2px;
+}
+.statValue {
+  font-family: var(--font-display); font-size: 2rem;
+  color: var(--gold); line-height: 1;
+}
+.statSub {
+  font-family: var(--font-mono); font-size: 0.65rem; color: #555;
+}
+
+/* ── Section ──────────────────────────────── */
+.section {
+  border: 1px solid #1a1a1a; padding: 1.5rem;
+  display: flex; flex-direction: column; gap: 0.75rem;
+}
+.sectionTitle {
+  font-family: var(--font-display); font-size: 1.1rem;
+  color: var(--white); letter-spacing: 3px;
+}
+.desc {
+  font-family: var(--font-mono); font-size: 0.65rem;
+  color: #555; letter-spacing: 1px;
+}
+.chartWrap { margin-top: 0.5rem; }
+
+/* ── Two col ──────────────────────────────── */
+.twoCol { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+/* ── Artist list ──────────────────────────── */
+.artistList { display: flex; flex-direction: column; gap: 0.5rem; }
+.artistRow {
+  display: grid; grid-template-columns: 2.5rem 14rem 1fr 5rem;
+  align-items: center; gap: 0.75rem;
+}
+.artistRank { font-family: var(--font-mono); font-size: 0.7rem; color: var(--gold); }
+.artistName { font-family: var(--font-body); font-size: 0.85rem; color: var(--white); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.artistBar { height: 4px; background: #1a1a1a; border-radius: 2px; overflow: hidden; }
+.artistBarFill { height: 100%; background: var(--gold); border-radius: 2px; transition: width 0.8s ease; }
+.artistCount { font-family: var(--font-mono); font-size: 0.7rem; color: var(--gray-light); text-align: right; }
+
+/* ── Band list ──────────────────────────────── */
+.bandList { display: flex; flex-direction: column; gap: 0.75rem; margin-top: 0.5rem; }
+.bandRow { display: grid; grid-template-columns: 5rem 1fr 5rem 5rem; align-items: center; gap: 0.75rem; }
+.bandName { font-family: var(--font-mono); font-size: 0.7rem; color: var(--gold); }
+.bandBar { height: 4px; background: #1a1a1a; border-radius: 2px; overflow: hidden; }
+.bandBarFill { height: 100%; background: #3a6ea5; border-radius: 2px; transition: width 0.8s ease; }
+.bandCount { font-family: var(--font-mono); font-size: 0.7rem; color: var(--gray-light); text-align: right; }
+.bandWeeks { font-family: var(--font-mono); font-size: 0.65rem; color: #444; text-align: right; }
